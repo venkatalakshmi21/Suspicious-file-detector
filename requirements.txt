@@ -1,1 +1,2 @@
-# No third-party packages required. Tkinter is part of many standard Python installations.
+# No third-party packages required. Python 3.9+ recommended.
+# Tkinter is included with most standard Windows Python installations.
