@@ -46,7 +46,8 @@ A lightweight, explainable **static file analysis** tool built in Python with a 
 
 ## 🏗️ Architecture
 
-![Architecture diagram](docs/architecture.png)
+![Architecture diagram](<img width="838" height="804" alt="Screenshot 2026-12-11 103849" src="https://github.com/user-attachments/assets/bebf427d-4223-4501-bf26-2abfe5802210" />
+)
 
 <details>
 <summary>Text version of the architecture (Mermaid)</summary>
